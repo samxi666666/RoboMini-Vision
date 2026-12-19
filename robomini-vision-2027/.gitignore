@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+runs/
+calibration/
+.DS_Store
+*.bundle
+ros_build/
+ros_install/
+build/
+install/
+log/
+runtime_onnx/
+recordings/
